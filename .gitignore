@@ -1,8 +1,53 @@
-.venv/
+
+# Python cache
 __pycache__/
-*.pyc
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Environment variables and secrets
 .env
+.env.*
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary audio recordings
+temp_audio/
+recordings/
 *.wav
 *.mp3
+
+# Build files
+build/
+dist/
+*.egg-info/
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Model and downloaded data
 models/
-.vscode/
+*.bin
+*.onnx
+*.pt
+*.pth
+
+# Local configuration
+config.local.py
