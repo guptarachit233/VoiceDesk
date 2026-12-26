@@ -38,3 +38,8 @@ tokenizers==0.23.3
 tqdm==4.70.2
 truststore==0.10.5
 typing_extensions==4.16.0
+PyGetWindow==0.0.9
+pycaw==20260927
+ddgs==9.16.1
+scipy==1.17.1
+PyAutoGUI==0.9.54

@@ -1,15 +1,28 @@
 
-# Python cache
-__pycache__/
-*.py[cod]
-*$py.class
-
 # Virtual environment
 .venv/
 venv/
 env/
 
-# Environment variables and secrets
+# Python cache
+__pycache__/
+*.py[cod]
+
+# PyInstaller build files
+build/
+dist/
+*.exe
+
+# Temporary audio recordings
+*.wav
+*.mp3
+recordings/
+
+# Backup files
+main_backup*.py
+*.bak
+
+# Environment variables
 .env
 .env.*
 
@@ -17,37 +30,19 @@ env/
 .vscode/
 .idea/
 
-# Operating system files
-.DS_Store
+# Windows and system files
 Thumbs.db
 desktop.ini
+.DS_Store
 
 # Logs
 *.log
 logs/
 
-# Temporary audio recordings
-temp_audio/
-recordings/
-*.wav
-*.mp3
-
-# Build files
-build/
-dist/
-*.egg-info/
-
-# Test and coverage files
+# Testing and coverage
 .pytest_cache/
 .coverage
 htmlcov/
 
-# Model and downloaded data
-models/
-*.bin
-*.onnx
-*.pt
-*.pth
-
-# Local configuration
-config.local.py
+main_backup.py
+main_backup1.py
